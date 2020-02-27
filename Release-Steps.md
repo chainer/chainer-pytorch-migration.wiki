@@ -5,4 +5,13 @@
 * Make a release
   * https://github.com/chainer/chainer-pytorch-migration/releases/new#
 * Make a sdist
+
+```
+python setup.py sdist
+```
+
 * Upload to PyPI
+
+```
+twine upload dist/chainer_pytorch_migration-X.Y.Z.tar.gz
+```
